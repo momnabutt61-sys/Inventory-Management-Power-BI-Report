@@ -4,7 +4,7 @@
 
 A 4-page Power BI report built on 5,000 products across 7 categories, 10 countries and 50 suppliers. It turns one flat inventory table into a star-schema model and a guided report that answers one business question per page, from "where are we?" to "who do we call?"
 
-Inventory Overview <img width="775" height="431" alt="Inventory Overview (Page-1)" src="https://github.com/user-attachments/assets/a149d25f-1c88-4afb-9fdc-6e374b605bf8" />
+**Inventory Overview** <img width="775" height="431" alt="Inventory Overview (Page-1)" src="https://github.com/user-attachments/assets/a149d25f-1c88-4afb-9fdc-6e374b605bf8" />
 
 ---
 
@@ -22,15 +22,16 @@ This report recalculates each product's status from **quantity vs. reorder point
 
 | | Finding |
 |---|---|
-| **2.50M units** in stock, worth **€1.25bn**. Home & Garden holds the most stock and the most value. |
-| **262 products (5.2%)** are at or below their reorder point. |
-| **79% of those at-risk products (208)** still show *In Stock* on the old flag. They are the hidden risk this report catches. |
-| Refilling them needs **10,351 units**, costing about **€4.96M**. 2,188 of those units come only from suppliers' minimum order quantities. |
-| **Books** has the most products below reorder (47) and the highest reorder cost. |
-| Average supplier lead time is **15.0 days**. **SUP041** is slowest (17.3 days) and **SUP050** fastest (12.1 days). |
-| Restocking peaked in **Jul 2024 (234 products)**. The last 12 months saw **1,347 restocks vs. 2,476** the year before, a **46% drop**. |
-| **Germany** holds the most stock (276,598 units, 11%) and **France** the least. Stock is spread fairly evenly across all 10 countries. |
-| **Aisle 02** is the busiest aisle (280 products). 989 of 1,000 shelf slots are used, and three shelves tie as fullest with 13 products each. |
+| | **2.50M units** in stock, worth **€1.25bn**. Home & Garden holds the most stock and the most value. |
+| | **262 products (5.2%)** are at or below their reorder point. |
+| | **79% of those at-risk products (208)** still show *In Stock* on the old flag. They are the hidden risk this report catches. |
+| | Refilling them needs **10,351 units**, costing about **€4.96M**. 2,188 of those units come only from suppliers' minimum order quantities. |
+| | **Books** has the most products below reorder (47) and the highest reorder cost. |
+| | Average supplier lead time is **15.0 days**. **SUP041** is slowest (17.3 days) and **SUP050** fastest (12.1 days). |
+| | Restocking peaked in **Jul 2024 (234 products)**. The last 12 months saw **1,347 restocks vs. 2,476** the year before, a **46% drop**. |
+| | **Germany** holds the most stock (276,598 units, 11%) and **France** the least. Stock is spread fairly evenly across all 10 countries. |
+| | **Aisle 02** is the busiest aisle (280 products). 989 of 1,000 shelf slots are used, and three shelves tie as fullest with 13 products each. |
+
 
 ---
 
